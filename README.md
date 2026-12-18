@@ -32,7 +32,7 @@
 
 ## 📂 Repository Structure
 
-```
+
 📦 coding-solutions/
 ├── leetcode/
 │   ├── easy/
